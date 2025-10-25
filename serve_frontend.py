@@ -18,7 +18,7 @@ sys.path.append(backend_dir)
 sys.path.append(os.path.join(backend_dir, 'ingestion'))
 
 # Now import the ingestion module
-from backend.ingestion.ingestion import process_all_csvs
+from ingestion.ingestion import process_all_csvs
 
 # Create Flask app with custom template loader
 app = Flask(__name__)
